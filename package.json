@@ -1,0 +1,25 @@
+{
+  "name": "btc-smart-money-machine-v2-1",
+  "version": "2.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "6.0.2",
+    "vite": "8.0.14",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "lucide-react": "1.17.0",
+    "@supabase/supabase-js": "2.106.2"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": "20.x",
+    "npm": "10.x"
+  },
+  "packageManager": "npm@10.8.2"
+}
